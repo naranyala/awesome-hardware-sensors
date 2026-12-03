@@ -895,6 +895,7 @@
 | [Random Nerd Tutorials](https://randomnerdtutorials.com/) | ESP32/ESP8266 sensor projects | [randomnerdtutorials.com](https://randomnerdtutorials.com/) |
 | [DroneBot Workshop](https://dronebotworkshop.com/) | In-depth sensor videos and articles | [dronebotworkshop.com](https://dronebotworkshop.com/) |
 | [All About Circuits](https://www.allaboutcircuits.com/) | Electronics fundamentals, sensor interfacing | [allaboutcircuits.com](https://www.allaboutcircuits.com/) |
+| [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) | Bilingual robotics resource guide with original links for sensors, components and perception tools (CC0 list data) | [GitHub](https://github.com/fendouai/awesome-embodied-ai) |
 | [SensorWiki](http://www.sensorwiki.org/) | Open knowledge base about sensors | [sensorwiki.org](http://www.sensorwiki.org/) |
 | [EEVBlog Forum](https://www.eevblog.com/forum/) | Electronics engineering discussions | [eevblog.com/forum](https://www.eevblog.com/forum/) |
 | [Kernel.org Documentation](https://docs.kernel.org/) | Linux kernel subsystem documentation | [docs.kernel.org](https://docs.kernel.org/) |
